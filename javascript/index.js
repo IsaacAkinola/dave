@@ -56,8 +56,13 @@ console.log(namE)
 
 let agE = null;
 
+alert ("Hello, the name of my school Leader with High Standards{LHS}")
 
+const username = prompt("what is your School ")
+console.log("The name of my school is  " + username)
 
+const schoolname = prompt("What grade are you, in your School")
+console.log("My grade is " + schoolname)
 
 
 
