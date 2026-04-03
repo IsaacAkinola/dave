@@ -56,22 +56,37 @@ console.log(namE)
 
 let agE = null;
 
-alert ("Hello, the name of my school Leader with High Standards{LHS}")
+// alert ("Hello, the name of my school Leader with High Standards{LHS}")
 
-const username = prompt("what is your School ")
-console.log("The name of my school is  " + username)
+// const username = prompt("what is your School ")
+// console.log("The name of my school is  " + username)
 
-const schoolname = prompt("What grade are you, in your School")
-console.log("My grade is " + schoolname)
+// const schoolname = prompt("What grade are you, in your School")
+// console.log("My grade is " + schoolname)
 
 
-alert ("Hello, the name of my family is Akinola")
+// alert ("Hello, the name of my family is Akinola")
 
-const bname = prompt("what is your Family name ")
-console.log("The name of my family is  " + bname)
+// const bname = prompt("what is your Family name ")
+// console.log("The name of my family is  " + bname)
 
-const ename = prompt("What group are you, in your School")
-console.log("My group is " + elname)
+// const ename = prompt("What group are you, in your School")
+// console.log("My group is " + elname)
+
+
+
+
+// const garname = prompt("What is the price of garri")
+// const bename = prompt("What is the price of beans")
+// console.log("The price of garri and beans is " + garname  + bename)
+
+let garri= Number(prompt("What is the price of garri"))
+let beans = Number(prompt("What is the price of beans"))
+console.log(garri + beans)
+
+
+
+
 
 
 
