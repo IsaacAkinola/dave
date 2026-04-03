@@ -65,4 +65,13 @@ const schoolname = prompt("What grade are you, in your School")
 console.log("My grade is " + schoolname)
 
 
+alert ("Hello, the name of my family is Akinola")
+
+const bname = prompt("what is your Family name ")
+console.log("The name of my family is  " + bname)
+
+const ename = prompt("What group are you, in your School")
+console.log("My group is " + elname)
+
+
 
