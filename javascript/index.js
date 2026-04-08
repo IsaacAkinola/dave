@@ -80,11 +80,21 @@ let agE = null;
 // const bename = prompt("What is the price of beans")
 // console.log("The price of garri and beans is " + garname  + bename)
 
-let garri= Number(prompt("What is the price of garri"))
-let beans = Number(prompt("What is the price of beans"))
-console.log(garri + beans)
+// let garri= Number(prompt("What is the price of garri"))
+// let beans = Number(prompt("What is the price of beans"))
+// console.log(garri + beans)
 
+let rice = Number(prompt("What is the price of rice"))
+let plantain = Number(prompt("what is the price for plantain"))
+console.log(rice - plantain)
 
+let groudnut = Number(prompt("What is the price of groundnut"))
+let colanut = Number(prompt("what is the price for colanut"))
+console.log(groudnut * colanut)
+
+let cocacola = Number(prompt("What is the price of cocacola"))
+let fanta = Number(prompt("what is the price for fanta"))
+console.log(cocacola / fanta)
 
 
 

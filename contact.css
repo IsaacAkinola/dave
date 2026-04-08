@@ -1,0 +1,37 @@
+.container{
+    max-width: 1100px;
+    margin-inline: auto;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    min-height: 1000px;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    position: relative;
+    padding: 20px;
+    border: 3px;
+}
+.innerbox{
+    width: 100px;
+    height: 100px;
+    border: 2px solid red;
+    position: absolute;
+}
+h1{
+    font-size: 40px; 
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+span{
+    color: blue;
+}
+.tab{
+    width: 500px;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+body{
+    background-color: blueviolet;
+}
